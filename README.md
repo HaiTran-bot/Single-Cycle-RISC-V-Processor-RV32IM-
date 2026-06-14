@@ -1,11 +1,7 @@
 # Single-Cycle RISC-V Processor (RV32IM)
 
-![Language](https://img.shields.io/badge/Language-Verilog%2FSystemVerilog-blue)
-![Architecture](https://img.shields.io/badge/Architecture-RISC--V_RV32IM-red)
-![Type](https://img.shields.io/badge/Type-Single_Cycle-orange)
-![Tool](https://img.shields.io/badge/Tool-Vivado_%7C_GTKWave-green)
 
-## 📌 Overview
+##  Overview
 
 This project implements a **Single-Cycle 32-bit RISC-V Processor**. Unlike pipelined architectures, this design executes the entire instruction—from Fetch to Writeback—in a single clock cycle (CPI = 1).
 
@@ -13,7 +9,7 @@ The core supports the **RV32IM** Instruction Set Architecture, featuring a custo
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Single-Cycle Execution:** Every instruction completes in one clock cycle, making the control logic straightforward and easy to analyze.
 * **ISA Support:** **RV32IM** (Integer + Multiplication & Division Extension).
@@ -24,7 +20,7 @@ The core supports the **RV32IM** Instruction Set Architecture, featuring a custo
 
 ---
 
-## 🏗️ Architecture Design
+##  Architecture Design
 
 ### 1. The Datapath
 The processor executes instructions in one continuous flow:
@@ -46,7 +42,7 @@ Unlike sequential dividers that take multiple clock cycles, this design uses an 
 
 ---
 
-## 📝 Supported Instructions (RV32IM)
+##  Supported Instructions (RV32IM)
 
 The processor supports a comprehensive subset of the RISC-V ISA:
 
